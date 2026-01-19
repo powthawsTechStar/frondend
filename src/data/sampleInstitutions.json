@@ -1,0 +1,72 @@
+[
+  {
+    "name": "KKP-GHS Academy",
+    "type": "school",
+    "address": {
+      "street": "123 Education Street",
+      "city": "ERODE",
+      "state": "TAMILNADU",
+      "country": "India"
+    },
+    "contactInfo": {
+      "email": "admin@ghskkp-academy.edu"
+    },
+    "establishedYear": 1985
+  },
+  {
+    "name": "GHSSEENAPURAM International",
+    "type": "school",
+    "address": {
+      "street": "456 Learning Road",
+      "city": "ERODE",
+      "state": "TAMILNADU",
+      "country": "India"
+    },
+    "contactInfo": {
+      "email": "admin@ghsseenapuram-intl.edu"
+    },
+    "establishedYear": 1972
+  },
+  {
+    "name": "GHSPAATHI Modern School",
+    "type": "school",
+    "address": {
+      "street": "789 Scholar Avenue",
+      "city": "Austin",
+      "state": "Texas",
+      "country": "United States"
+    },
+    "contactInfo": {
+      "email": "admin@ghspaathi-modern.edu"
+    },
+    "establishedYear": 1995
+  },
+  {
+    "name": "GHSPALAPALAYAM Central",
+    "type": "school",
+    "address": {
+      "street": "101 Education Park",
+      "city": "ERODE",
+      "state": "TAMILNADU",
+      "country": "India"
+    },
+    "contactInfo": {
+      "email": "admin@ghspalapalayam-central.edu"
+    },
+    "establishedYear": 2000
+  },
+  {
+    "name": "BHARATHI SCHOOL Excellence",
+    "type": "school",
+    "address": {
+      "street": "202 Knowledge Street",
+      "city": "ERODE",
+      "state": "TAMILNADU",
+      "country": "India"
+    },
+    "contactInfo": {
+      "email": "admin@bharathi-excellence.edu"
+    },
+    "establishedYear": 1988
+  }
+]
